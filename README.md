@@ -1,4 +1,5 @@
-# Sistema de Gestión de Turnos — Clínica Salud Itá
+# \-Sistema de Gestión de Turnos — Clínica Salud Itá
+
 
 
 Sistema web para gestionar turnos médicos de la Clínica Salud Itá,
@@ -21,19 +22,21 @@ ubicada en Itá Ibaté, Corrientes.
 
 ## Funcionalidades planificadas
 
-- [ ] Registro de turnos online
-- [ ] Cancelación de turnos
-- [ ] Notificaciones automáticas por email
-- [ ] Panel de administración para recepcionista
-- [ ] Agenda del Médico
+* \[ ] Registro de turnos online
+* \[ ] Cancelación de turnos
+* \[ ] Notificaciones automáticas por email
+* \[ ] Panel de administración para recepcionista
+* \[ ] Agenda del Médico
+
 
 
 ## Tecnologías
 
-- Backend: (a definir)
-- Fronted: (a definir)
-- Base de datos: (a definir)
+* Backend: (a definir)
+* Fronted: (a definir)
+* Base de datos: (a definir)
 
 ## Documentación
 
 Ver carpeta '/docs' para la ERS, casos de uso y wireframes
+
